@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Spore Multiplayer is a fan-made mod that brings online play to Spore with friends and public servers of up to 30 players." />
+  <meta name="theme-color" content="#09111f" />
+  <title>Spore Multiplayer — Official Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="galaxy" aria-hidden="true"></canvas><div class="bg-stars" aria-hidden="true"></div>
+  <div class="bg-nebula bg-nebula-a" aria-hidden="true"></div>
+  <div class="bg-nebula bg-nebula-b" aria-hidden="true"></div>
+  <div class="planet planet-lg" aria-hidden="true"></div>
+  <div class="planet planet-sm" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Spore Multiplayer Home">
+        <span class="brand-icon"></span>
+        <span class="brand-text">Spore Multiplayer</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#play">How to Play</a>
+        <a href="#community">Community</a>
+      </nav>
+      <a class="btn btn-small btn-discord" href="https://discord.gg/FmDxTmnsP9" target="_blank" rel="noreferrer">Join Discord</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">A fan-made multiplayer mod</p>
+          <h1 class="hero-title">
+            <svg class="spore-wordmark" viewBox="0 0 590 155" role="img" aria-label="SPORE" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="letter" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4ffff"/><stop offset=".48" stop-color="#b5e9ff"/><stop offset=".5" stop-color="#8fc7eb"/><stop offset="1" stop-color="#e0f8ff"/></linearGradient></defs><g fill="none" stroke="url(#letter)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M108 37H58Q30 37 30 63T58 87H87Q115 87 115 111T87 135H30 M145 135V37H192Q224 37 224 68T192 99H145 M357 135V37H403Q437 37 437 68T403 99H357 M398 99L437 135 M559 37H467V135H559 M467 86H538"/><circle cx="285" cy="86" r="49"/></g><path d="M265 105c-22-23 4-54 28-43 17 9 13 34-3 38-12 3-21-9-14-19" fill="none" stroke="#c2f5ff" stroke-width="4" stroke-linecap="round"/><ellipse cx="285" cy="86" rx="69" ry="19" transform="rotate(-39 285 86)" fill="none" stroke="#d8f8ff" stroke-width="2"/><circle cx="338" cy="43" r="4" fill="#f3ffff"/></svg>
+            <span class="hero-title-bottom">MULTIPLAYER</span>
+          </h1>
+          <p class="hero-subtitle">
+            Evolution is better together. Spore Multiplayer aims to bring real players, shared adventures with friends and public servers designed for <strong>up to 30 players</strong> to Spore.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://discord.gg/FmDxTmnsP9" target="_blank" rel="noreferrer">Enter the Community</a>
+            <a class="btn btn-secondary" href="#features">Explore Features</a>
+          </div>
+          <ul class="hero-stats" aria-label="Project highlights">
+            <li><strong>30</strong><span>Target capacity per public server</span></li>
+            <li><strong>Online</strong><span>Co-op & community sessions</span></li>
+            <li><strong>Community</strong><span>Discord-based support & events</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card reveal delay-1" aria-label="Spore Multiplayer Overview">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Community-powered experience
+          </div>
+          <div class="hero-panel">
+            <div class="hero-panel-row">
+              <span>Project</span>
+              <strong>Fan-made mod</strong>
+            </div>
+            <div class="hero-panel-row">
+              <span>Play Style</span>
+              <strong>Friends + Public Servers</strong>
+            </div>
+            <div class="hero-panel-row">
+              <span>Best for</span>
+              <strong>Shared Spore adventures</strong>
+            </div>
+            <div class="hero-panel-row">
+              <span>Community Hub</span>
+              <strong>Discord</strong>
+            </div>
+          </div>
+          <div class="orbit-visual" aria-hidden="true">
+            <div class="orbit-ring orbit-ring-a"></div>
+            <div class="orbit-ring orbit-ring-b"></div>
+            <div class="core-globe"></div>
+            <div class="satellite satellite-a"></div>
+            <div class="satellite satellite-b"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-soft">
+      <div class="container reveal">
+        <div class="section-heading centered">
+          <p class="eyebrow">What is it?</p>
+          <h2>Bring Spore into a shared online experience</h2>
+          <p>
+            Spore Multiplayer is a fan-made mod project designed for players who want to experience Spore together.
+            Whether you want to play casually with friends or meet others on public servers, the goal is to make
+            Spore feel social, alive, and replayable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Main Features</p>
+          <h2>Built for community play</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">✦</div>
+            <h3>Multiplayer Sessions</h3>
+            <p>Play together in real time and turn Spore into a shared experience instead of a solo adventure.</p>
+          </article>
+          <article class="feature-card reveal delay-1">
+            <div class="feature-icon">◎</div>
+            <h3>Friends & Public Servers</h3>
+            <p>Create private sessions with friends or join public servers built for a wider community experience.</p>
+          </article>
+          <article class="feature-card reveal delay-2">
+            <div class="feature-icon">◉</div>
+            <h3>Up to 30 Players</h3>
+            <p>Public servers are designed for up to 30 players, creating a more social world to explore.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">☄</div>
+            <h3>Shared Adventures</h3>
+            <p>Rediscover the universe of Spore with other members of the community.</p>
+          </article>
+          <article class="feature-card reveal delay-1">
+            <div class="feature-icon">⌘</div>
+            <h3>Community Driven</h3>
+            <p>News, support, feedback and announcements can all be centralized through the community Discord.</p>
+          </article>
+          <article class="feature-card reveal delay-2">
+            <div class="feature-icon">⚡</div>
+            <h3>Development Updates</h3>
+            <p>Follow progress and release announcements through the official Discord.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="play" class="section section-soft">
+      <div class="container steps-wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How to Play</p>
+          <h2>Get started in a few simple steps</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <h3>Join the Discord</h3>
+            <p>Enter the official community to stay updated, meet players, and access the latest setup information.</p>
+          </article>
+          <article class="step-card reveal delay-1">
+            <span class="step-number">02</span>
+            <h3>Install the Mod</h3>
+            <p>Check the official Discord for build availability and installation instructions.</p>
+          </article>
+          <article class="step-card reveal delay-2">
+            <span class="step-number">03</span>
+            <h3>Play with Others</h3>
+            <p>Host private sessions with friends or jump into public servers with up to 30 players.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="section community-section">
+      <div class="container community-card reveal">
+        <div class="community-copy">
+          <p class="eyebrow">Official Community</p>
+          <h2>Join the Spore Multiplayer Discord</h2>
+          <p>
+            Meet other players, follow updates, share feedback, get support, and be part of the community shaping the mod.
+          </p>
+        </div>
+        <div class="community-actions">
+          <a class="btn btn-primary" href="https://discord.gg/FmDxTmnsP9" target="_blank" rel="noreferrer">Open Discord</a>
+          <p class="community-note">Invite link: <span>discord.gg/FmDxTmnsP9</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Quick answers</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>What is Spore Multiplayer?</summary>
+            <p>An independent fan-made mod project focused on bringing online multiplayer to Spore.</p>
+          </details>
+          <details class="faq-item reveal delay-1">
+            <summary>Can I play with friends?</summary>
+            <p>Yes. The main goal is to support sessions with friends as well as public servers.</p>
+          </details>
+          <details class="faq-item reveal delay-2">
+            <summary>How many players can join a public server?</summary>
+            <p>Public servers are designed for up to 30 players per session.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Where do I get updates and help?</summary>
+            <p>The official Discord community is the central hub for announcements, support and player coordination.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <p class="footer-brand">Spore Multiplayer</p>
+        <p class="footer-copy">Independent fan-made modification. Not affiliated with or endorsed by EA or Maxis. Spore and associated trademarks belong to their respective owners.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/rdopaa/Spore-Multiplayer">GitHub</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#play">How to Play</a>
+        <a href="https://discord.gg/FmDxTmnsP9" target="_blank" rel="noreferrer">Discord</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
